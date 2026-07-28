@@ -1,5 +1,7 @@
 # The Greensill Capital Collapse: A Case Study in Supply Chain Finance Gone Wrong
 
+[Download the slide deck PDF](https://raw.githubusercontent.com/romeofinance/greensill-capital-case/main/greensill-slides.pdf)
+
 ## From Sugar Cane to Supply Chains
 
 Lex Greensill grew up on a sugar cane and melon farm in Bundaberg, Queensland — the kind of place better known for rum than for financial innovation. His origin story, which he told *constantly*, went like this: his parents' farm nearly went under because big buyers paid late, and young Lex watched them suffer the indignity of begging for credit just to bridge the gap between delivering their crop and getting paid for it. This experience, Greensill would later tell investors, prime ministers, and anyone who would listen, was the animating force behind his life's work: democratizing supply chain finance.
